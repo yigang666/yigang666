@@ -1,0 +1,52 @@
+name: Update Projects table
+
+# A personal account has no Actions event for another repository being
+# created, deleted, renamed, or having its visibility or description changed.
+# Those repository webhooks are org- and app-level. This workflow refreshes
+# the table on a schedule, on demand, or when an external hook sends
+# repository_dispatch. A push of this file or the script is the test path.
+# README-only commits are outside the path filter, the job skips an empty
+# diff, and GITHUB_TOKEN pushes do not start workflows.
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [repos-changed]
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/update-projects.yml
+      - scripts/update_projects.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-projects-table
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Regenerate Projects table
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_projects.py
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README unchanged; skipping commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update Projects table"
+          git push
