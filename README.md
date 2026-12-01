@@ -23,7 +23,6 @@ I build, deploy and automate things end to end. 关注 cloud infrastructure、De
 | [**yigang666.github.io**](https://github.com/yigang666/yigang666.github.io) | TypeScript |
 | [**Shift-Roster-Planner**](https://github.com/yigang666/Shift-Roster-Planner) | for ITOC shift roster arrangement usage |
 | [**MetalFlow-AI**](https://github.com/yigang666/MetalFlow-AI) | AI Metal Trading Sales & Operations Platform |
-| [**securefin**](https://github.com/yigang666/securefin) | HTML |
 | [**hedge-fund-signal-bot**](https://github.com/yigang666/hedge-fund-signal-bot) | Python |
 
 <!-- PROJECTS:END -->
