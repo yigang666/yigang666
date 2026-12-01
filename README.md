@@ -1,53 +1,32 @@
-# Hi there, I'm Aaron Lee 👋
+<h1 align="center">Hi, I'm AronLee 👋</h1>
+<p align="center"><b>Aspiring Cloud & Infrastructure Engineer · 从西安到新加坡</b><br/>
+I build, deploy and automate things end to end. 关注 cloud infrastructure、DevOps、CI/CD、automation 和 reliability。</p>
 
-*Software engineer in Singapore — turning AI conversations into articles that last.*
+---
 
-[![GitHub followers](https://img.shields.io/github/followers/yigang666?label=Follow&style=social)](https://github.com/yigang666)
-[![Website](https://img.shields.io/badge/Website-yigang666.github.io-46a2f1?style=flat-square&logo=Google-Chrome&logoColor=white)](https://yigang666.github.io/)
-![Profile Views](https://komarev.com/ghpvc/?username=yigang666&color=46a2f1&style=flat-square)
+### 🧰 Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,cs,html,css,fastapi,sqlite,git,github,githubactions,linux&theme=light" />
+</p>
 
-A little more about me...
+**Currently focusing on / 正在深入：** Containers (Docker) · IaC (Terraform) · CI/CD pipelines · Cloud platforms · Observability & reliability
 
-```js
-const yigang = {
-  name: "Aaron Lee",
-  location: "Singapore",
-  languages: ["TypeScript", "JavaScript", "Python", "Java", "C#"],
-  askMeAbout: [
-    "java microservices observability",
-    "dynatrace apm",
-    "linux & rhcsa",
-    "ci/cd with github actions",
-    "turning ai chats into blog posts"
-  ],
-  technologies: {
-    frontend: ["Next.js", "React", "TypeScript"],
-    backend: ["Java", "Python", "Node.js"],
-    observability: ["Dynatrace"],
-    devOps: ["GitHub Actions", "Docker", "Kubernetes"],
-    databases: ["PostgreSQL", "MongoDB"],
-    cloud: ["AWS"]
-  },
-  currentFocus: "Turning AI conversations into lasting articles — and the observability and automation behind them",
-  funFact: "I write about what I just learned, so I don't have to learn it twice."
-};
-```
+---
 
-### 🛠️ Some Things I've Built
+### 🚀 Projects
 
-- **[hedge-fund-signal-bot](https://github.com/yigang666/hedge-fund-signal-bot)** — AI-driven intraday signal bot (INTC first): volume breakout, Bollinger/RSI and Finnhub sentiment, pushed to Telegram. Signals only, never auto-trades. `Python`
-- **[thought-engine](https://github.com/yigang666/thought-engine)** — Publish and read articles; uploading Markdown needs Google sign-in. `Python`
-- **[Image-to-Pixelated-3D-Model-App](https://github.com/yigang666/Image-to-Pixelated-3D-Model-App)** — One tap turns a photo into a Minecraft-style voxel 3D model, iOS & Android. `C#`
-- **[securefin](https://github.com/yigang666/securefin)** — Production-grade financial transaction recording service: secure CI/CD, GitOps, Kubernetes hardening, observability-as-code. `Node.js`
-- **[yigang666.github.io](https://github.com/yigang666/yigang666.github.io)** — My personal homepage and blog. `TypeScript` `Next.js`
+| Project | What it is |
+|---|---|
+| [**Thought Engine**](https://github.com/yigang666/thought-engine) | 全栈 Web 应用（FastAPI + Google OAuth），部署在 Render，有自动化测试。把人和 AI 的对话整理成文章发布。🔗 [Live](https://thought-engine.onrender.com) · 进行中：迁移到 Postgres、SEO |
+| [**Shift-Roster-Planner**](https://github.com/yigang666/Shift-Roster-Planner) | Python 工具，用来排 ITOC 值班表 (for ITOC shift roster arrangement) |
+| [**MetalFlow-AI**](https://github.com/yigang666/MetalFlow-AI) | AI Metal Trading Sales & Operations Platform |
+| [**hedge-fund-signal-bot**](https://github.com/yigang666/hedge-fund-signal-bot) | Python signal bot（待补充） |
+| [**securefin**](https://github.com/yigang666/securefin) | （待补充） |
+| [**Image-to-Pixelated-3D-Model-App**](https://github.com/yigang666/Image-to-Pixelated-3D-Model-App) | C# 应用：image to pixelated 3D model |
+| [**yigang666.github.io**](https://github.com/yigang666/yigang666.github.io) | Personal site, TypeScript, GitHub Pages |
 
-### 📝 Latest from My Blog
+---
 
-- [Setting Up Dynatrace APM for Java Microservices](https://yigang666.github.io/blog/dynatrace-apm-java/)
-- [RHCSA Study Notes](https://yigang666.github.io/blog/rhcsa-study-notes/)
-- [CI/CD Pipeline for Static Sites on GitHub Actions](https://yigang666.github.io/blog/cicd-github-actions/)
-
-### 📊 My GitHub Stats
-
-![Aaron's GitHub stats](https://github-readme-stats.vercel.app/api?username=yigang666&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yigang666&layout=compact&theme=tokyonight)
+### 📫 Contact
+- ✉️ Email: [LYG19960729@gmail.com](mailto:LYG19960729@gmail.com)
+- 📍 Location: Singapore
