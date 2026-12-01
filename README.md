@@ -6,7 +6,7 @@ I build, deploy and automate things end to end. 关注 cloud infrastructure、De
 
 ### 🧰 Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,cs,html,css,fastapi,sqlite,git,github,githubactions,linux&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python&theme=light" title="Python" alt="Python" /> <img src="https://skillicons.dev/icons?i=ts&theme=light" title="TypeScript" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=cs&theme=light" title="C#" alt="C#" /> <img src="https://skillicons.dev/icons?i=html&theme=light" title="HTML" alt="HTML" /> <img src="https://skillicons.dev/icons?i=css&theme=light" title="CSS" alt="CSS" /> <img src="https://skillicons.dev/icons?i=fastapi&theme=light" title="FastAPI" alt="FastAPI" /> <img src="https://skillicons.dev/icons?i=sqlite&theme=light" title="SQLite" alt="SQLite" /> <img src="https://skillicons.dev/icons?i=git&theme=light" title="Git" alt="Git" /> <img src="https://skillicons.dev/icons?i=github&theme=light" title="GitHub" alt="GitHub" /> <img src="https://skillicons.dev/icons?i=githubactions&theme=light" title="GitHub Actions (CI/CD)" alt="GitHub Actions (CI/CD)" /> <img src="https://skillicons.dev/icons?i=linux&theme=light" title="Linux" alt="Linux" />
 </p>
 
 **Currently focusing on / 正在深入：** Containers (Docker) · IaC (Terraform) · CI/CD pipelines · Cloud platforms · Observability & reliability
