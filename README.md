@@ -22,6 +22,7 @@ I build, deploy and automate things end to end. 关注 cloud infrastructure、De
 | [**thought-engine**](https://github.com/yigang666/thought-engine) | Python |
 | [**yigang666.github.io**](https://github.com/yigang666/yigang666.github.io) | TypeScript |
 | [**Shift-Roster-Planner**](https://github.com/yigang666/Shift-Roster-Planner) | for ITOC shift roster arrangement usage |
+| [**cloud-infrastructure-labs**](https://github.com/yigang666/cloud-infrastructure-labs) | Personal hands-on cloud infrastructure and DevOps engineering labs |
 | [**MetalFlow-AI**](https://github.com/yigang666/MetalFlow-AI) | AI Metal Trading Sales & Operations Platform |
 | [**hedge-fund-signal-bot**](https://github.com/yigang666/hedge-fund-signal-bot) | Python |
 
